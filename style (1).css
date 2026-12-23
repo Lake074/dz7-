@@ -1,0 +1,82 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f8;
+    margin: 0;
+}
+
+main {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 24px 12px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.slider {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.viewport {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.track {
+    display: flex;
+    transition: transform 0.4s;
+}
+
+.track img {
+    flex: 0 0 calc(100% / 3);
+    width: calc(100% / 3);
+    height: auto;
+    aspect-ratio: 1;
+    padding: 0 6px;
+    box-sizing: border-box;
+}
+
+.arrow {
+    flex: 0 0 40px;
+    height: 40px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.arrow:disabled {
+    opacity: 0.3;
+    cursor: default;
+}
+
+.pager {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.pager button {
+    width: 14px;
+    height: 14px;
+    padding: 0;
+    border: 1px solid #2f6fb0;
+    border-radius: 50%;
+    background: #fff;
+    cursor: pointer;
+}
+
+.pager button.active {
+    background: #2f6fb0;
+}
+
+@media (max-width: 600px) {
+    .track img {
+        flex-basis: 100%;
+        width: 100%;
+    }
+}
